@@ -1,3 +1,4 @@
+![bild på henne](https://github.com/itggot-William-Eriksson/Gr-nssnittsprojekt1/blob/master/Christina%20Jansson.jpg?raw=true)
 # Christina Jansson
 Christina Jansson är en troende person som aldrig missar en gudstjänst på söndagar. Hennes lokala kyrka har dock dåligt med parkeringsplatser och det blir ibland lite stressigt. Att komma försent till gudstjänsten står inte på hennes agenda, det är både pinsamt och oförskämt. Hon kör sin fina ford som för henne är en viktig del av hennes personlighet. Utan forden och gud skulle hon inte komma långt. 
 
